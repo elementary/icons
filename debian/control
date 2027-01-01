@@ -2,7 +2,7 @@ Source: elementary-icon-theme
 Section: gnome
 Priority: optional
 Maintainer: Cody Garver <cody@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                librsvg2-bin,
                meson,
                x11-apps
